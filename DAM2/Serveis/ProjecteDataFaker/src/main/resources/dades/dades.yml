@@ -1,0 +1,242 @@
+ca:
+  faker:
+    equip:
+      nom:
+        - Pixel Forge
+        - Dragon Studio
+        - Neon Wolves
+        - Iron Quill
+        - Shadow Pixel
+        - Quantum Leap
+        - Crimson Owls
+        - Echo Games
+        - Blue Nova
+        - Lunar Forge
+        - Arcane Pixel
+        - Phoenix Code
+        - Void Walkers
+        - Golden Gears
+        - Silent Storm
+        - Frost Byte
+        - Rogue Signal
+        - Cosmic Dust
+        - Black Lotus
+        - Wild Ember
+        - Ghost Circuit
+        - Titan Works
+        - Mystic Fox
+        - Night Harbor
+        - Solar Drift
+        - Rusty Anvil
+        - Velvet Glitch
+        - Storm Canvas
+        - Amber Core
+        - Hollow Moon
+
+      # Parts per generar noms compostos
+      nom_prefix:
+        - Pixel
+        - Neon
+        - Shadow
+        - Crimson
+        - Iron
+        - Lunar
+        - Solar
+        - Arcane
+        - Quantum
+        - Cosmic
+        - Rogue
+        - Wild
+        - Silent
+        - Golden
+        - Frost
+        - Ember
+        - Mystic
+        - Hollow
+      nom_sufix:
+        - Forge
+        - Wolves
+        - Studio
+        - Games
+        - Works
+        - Labs
+        - Collective
+        - Guild
+        - Factory
+        - Workshop
+        - Legion
+        - Syndicate
+        - Foundry
+        - Crew
+        - Dynamics
+        - Interactive
+      nom_compost: "#{equip.nom_prefix} #{equip.nom_sufix}"
+
+      descripcio:
+        - Equip especialitzat en el desenvolupament de videojocs d'aventura i món obert.
+        - Grup centrat en jocs mòbils amb mecàniques casuals i monetització equilibrada.
+        - Equip dedicat a jocs indie amb un estil artístic molt marcat.
+        - Estudi enfocat en experiències multijugador cooperatives i competitives.
+        - Equip responsable del desenvolupament de jocs de rol amb narrativa ramificada.
+        - Grup especialitzat en prototips ràpids i experimentació de mecàniques noves.
+        - Equip orientat a jocs de realitat virtual i experiències immersives.
+        - Equip de producció de jocs de plataformes en 2D amb estètica retro.
+        - Equip centrat en jocs de supervivència amb un sistema de crafting profund.
+        - Grup dedicat a simuladors de gestió amb economies complexes.
+        - Estudi especialitzat en jocs d'acció i trets en primera persona.
+        - Equip enfocat en puzles i jocs de lògica amb disseny minimalista.
+        - Equip responsable de jocs de carreres amb físiques realistes.
+        - Grup que desenvolupa jocs d'estratègia en temps real amb IA avançada.
+        - Equip especialitzat en jocs de terror amb ambientació atmosfèrica.
+        - Estudi dedicat a jocs educatius i serious games per a totes les edats.
+        - Equip centrat en jocs de lluita amb combats ràpids i precisos.
+        - Grup orientat a experiències narratives interactives i walking simulators.
+        - Equip especialitzat en jocs de cartes i estratègia per torns.
+        - Estudi enfocat en jocs de món obert amb generació procedural de mapes.
+        - Equip dedicat al port i optimització de jocs per a consoles i PC.
+        - Grup responsable de jocs cooperatius locals pensats per a jugar en família.
+        - Equip especialitzat en jocs de ritme i música amb sincronització precisa.
+        - Estudi centrat en live-service i actualitzacions contínues de contingut.
+      lider: "#{name.first_name} #{name.last_name}"
+      membre: "#{name.first_name} #{name.last_name}"
+
+    joc:
+      sistema_operatius:
+        - Windows
+        - macOS
+        - Linux
+        - Android
+        - iOS
+        - PlayStation
+        - Xbox
+        - Nintendo Switch
+        - SteamOS
+      plataformes_descarrega:
+        - Steam
+        - Epic Games Store
+        - GOG
+        - Microsoft Store
+        - Xbox Game Pass
+        - PlayStation Store
+        - Nintendo eShop
+        - Google Play Store
+        - App Store
+        - itch.io
+        - EA App
+        - Ubisoft Connect
+        - Battle.net
+      dlc:
+        nom_prefix:
+          - Destrucció
+          - Venjança
+          - Caiguda
+          - Ascens
+          - Regne
+          - Imperi
+          - Fúria
+          - Ombra
+          - Llegat
+          - Crepuscle
+          - Alba
+          - Tempesta
+          - Foc
+          - Gel
+          - Ruïna
+          - Orde
+          - Caos
+          - Setge
+          - Batalla
+          - Guerra
+          - Conquesta
+          - Rebel·lió
+          - Revolta
+          - Apocalipsi
+          - Renaixement
+          - Eclipsi
+          - Llindar
+          - Abisme
+          - Fortalesa
+          - Cacera
+          - Missió
+          - Ofensiva
+          - Invasió
+          - Resistència
+          - Supervivència
+          - Evolució
+          - Revolució
+          - Expedició
+          - Odissea
+          - Crònica
+          - Despertar
+          - Triomf
+          - Cataclisme
+          - Horitzó
+          - Frontera
+          - Llegenda
+          - Èxode
+          - Naufragi
+          - Col·lapse
+          - Pacte
+          - Judici
+          - Tribut
+          - Sacrifici
+          - Redempció
+          - Origen
+          - Silenci
+          - Maledicció
+          - Profecia
+          - Tresor
+          - Laberint
+          - Cova
+        nom_sufix:
+          - Total
+          - Final
+          - Fatal
+          - Mortal
+          - Immortal
+          - Letal
+          - Brutal
+          - Infernal
+          - Eternal
+          - Cruel
+          - Salvatge
+          - Ancestral
+          - Radical
+          - Universal
+          - Virtual
+          - Digital
+          - Imperial
+          - Real
+          - Feroç
+          - Audaç
+          - Veloç
+          - Atroç
+          - Tenaç
+          - Terrible
+          - Imparable
+          - Inevitable
+          - Invencible
+          - Implacable
+          - Increïble
+          - Impossible
+          - Insaciable
+          - Valent
+          - Brillant
+          - Ardent
+          - Suprem
+          - Absolut
+          - Extrem
+          - Perillós
+          - Oblidat
+          - Maleït
+          - Sagrat
+          - Perdut
+          - Etern
+          - Gelat
+          - Sinistre
+          - Misteriós
+          - Legendari
+          - Colossal
+          - Còsmic
+          - Fantasmal
+        nom_compost: "#{joc.dlc.nom_prefix} #{joc.dlc.nom_sufix}"

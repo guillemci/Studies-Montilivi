@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Guerrers</string>
+
+    <!-- Textos de les enumeracions del model.
+         El nom és el mateix que el de la icona: R.string.rang_cap i R.drawable.rang_cap -->
+
+    <!-- Guerrer.Rang -->
+    <string name="rang_novell">Novell</string>
+    <string name="rang_soldat">Soldat</string>
+    <string name="rang_vetera">Veterà</string>
+    <string name="rang_oficial">Oficial</string>
+    <string name="rang_cap">Cap</string>
+    <string name="rang_general">General</string>
+    <string name="rang_llegenda">Llegenda</string>
+
+    <!-- Guerrer.Equipament -->
+    <string name="equipament_espasa">Espasa</string>
+    <string name="equipament_destral">Destral</string>
+    <string name="equipament_llansa">Llança</string>
+    <string name="equipament_arc">Arc</string>
+    <string name="equipament_armadura">Armadura</string>
+    <string name="equipament_escut">Escut</string>
+    <string name="equipament_casc">Casc</string>
+    <string name="equipament_cavall">Cavall</string>
+    <string name="equipament_pocio_curacio">Poció de curació</string>
+    <string name="equipament_daga">Daga</string>
+    <string name="equipament_martell">Martell</string>
+    <string name="equipament_fona">Fona</string>
+
+    <!-- Guerrer.Habilitat -->
+    <string name="habilitat_combat">Combat</string>
+    <string name="habilitat_estrategia">Estratègia</string>
+    <string name="habilitat_vigilancia">Vigilància</string>
+    <string name="habilitat_espionatge">Espionatge</string>
+    <string name="habilitat_exploracio">Exploració</string>
+    <string name="habilitat_magia">Màgia</string>
+    <string name="habilitat_curacio">Curació</string>
+    <string name="habilitat_sigil">Sigil</string>
+
+    <!-- Guerrer.Batalla.Resultat (no té icona) -->
+    <string name="resultat_victoria">Victòria</string>
+    <string name="resultat_derrota">Derrota</string>
+    <string name="resultat_empat">Empat</string>
+    <string name="resultat_retirada">Retirada</string>
+
+    <!-- Clan.Filosofia -->
+    <string name="filosofia_honor">Honor</string>
+    <string name="filosofia_poder">Poder</string>
+    <string name="filosofia_saviesa">Saviesa</string>
+    <string name="filosofia_lleialtat">Lleialtat</string>
+    <string name="filosofia_llibertat">Llibertat</string>
+    <string name="filosofia_justicia">Justícia</string>
+    <string name="filosofia_valor">Valor</string>
+    <string name="filosofia_compassio">Compassió</string>
+
+    <!-- Clan.Tradicio -->
+    <string name="tradicio_religiosa">Religiosa</string>
+    <string name="tradicio_militar">Militar</string>
+    <string name="tradicio_social">Social</string>
+    <string name="tradicio_cultural">Cultural</string>
+    <string name="tradicio_festiva">Festiva</string>
+
+    <!-- Territori.Clima -->
+    <string name="clima_temperat">Temperat</string>
+    <string name="clima_continental">Continental</string>
+    <string name="clima_mediterrani">Mediterrani</string>
+    <string name="clima_polar">Polar</string>
+    <string name="clima_tropical">Tropical</string>
+    <string name="clima_desertic">Desèrtic</string>
+    <string name="clima_muntanyos">Muntanyós</string>
+
+    <!-- Territori.TipusTerritori -->
+    <string name="terreny_muntanya">Muntanya</string>
+    <string name="terreny_pla">Pla</string>
+    <string name="terreny_costa">Costa</string>
+    <string name="terreny_desert">Desert</string>
+    <string name="terreny_selva">Selva</string>
+    <string name="terreny_glaciar">Glaciar</string>
+</resources>

@@ -1,6 +1,8 @@
 package org.example.Model
 
-import Equip
+import cat.institutmontilivi.guerrers.model.Empresa
+import cat.institutmontilivi.guerrers.model.Equip
+import cat.institutmontilivi.guerrers.model.Joc
 import kotlinx.serialization.Serializable
 
 @Serializable

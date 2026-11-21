@@ -1,3 +1,66 @@
 <resources>
     <string name="app_name">DataFakerDadesCarregades</string>
+
+    <!-- Especialitat -->
+    <string name="especialitat_animacio">Animació</string>
+    <string name="especialitat_art">Art</string>
+    <string name="especialitat_disseny">Disseny</string>
+    <string name="especialitat_gameplay">Jugabilitat</string>
+    <string name="especialitat_guio">Guió</string>
+    <string name="especialitat_modelatge_3d">Modelatge 3D</string>
+    <string name="especialitat_musica">Música</string>
+    <string name="especialitat_produccio">Producció</string>
+    <string name="especialitat_programacio">Programació</string>
+    <string name="especialitat_so">So</string>
+    <string name="especialitat_testing">Proves</string>
+    <string name="especialitat_ui_ux">UI/UX</string>
+
+    <!-- EstatEmpresa -->
+    <string name="estatempresa_activa">Activa</string>
+    <string name="estatempresa_adquirida">Adquirida</string>
+    <string name="estatempresa_en_bancarrota">En fallida</string>
+    <string name="estatempresa_en_reestructuracio">En reestructuració</string>
+    <string name="estatempresa_fusionada">Fusionada</string>
+    <string name="estatempresa_inactiva">Inactiva</string>
+    <string name="estatempresa_tancada">Tancada</string>
+
+    <!-- Genere -->
+    <string name="genere_accio">Acció</string>
+    <string name="genere_aventura">Aventura</string>
+    <string name="genere_carreres">Carreres</string>
+    <string name="genere_esports">Esports</string>
+    <string name="genere_estrategia">Estratègia</string>
+    <string name="genere_musical">Musical</string>
+    <string name="genere_plataformes">Plataformes</string>
+    <string name="genere_puzzle">Trencaclosques</string>
+    <string name="genere_rol">Rol</string>
+    <string name="genere_simulacio">Simulació</string>
+    <string name="genere_supervivencia">Supervivència</string>
+    <string name="genere_terror">Terror</string>
+
+    <!-- PEGI -->
+    <string name="pegi_3">PEGI 3</string>
+    <string name="pegi_7">PEGI 7</string>
+    <string name="pegi_12">PEGI 12</string>
+    <string name="pegi_16">PEGI 16</string>
+    <string name="pegi_18">PEGI 18</string>
+
+    <!-- TIER equip -->
+    <string name="tierequip_avancat">Avançat</string>
+    <string name="tierequip_elit">Èlit</string>
+    <string name="tierequip_expert">Expert</string>
+    <string name="tierequip_standard">Estàndard</string>
+
+    <!-- TipusEmpresa -->
+    <string name="tipusempresa_altra">Altra</string>
+    <string name="tipusempresa_desenvolupadora">Desenvolupadora</string>
+    <string name="tipusempresa_desenvolupadora_i_distribuidora">Desenvolupadora i distribuïdora</string>
+    <string name="tipusempresa_distribuidora">Distribuïdora</string>
+    <string name="tipusempresa_editora">Editora</string>
+    <string name="tipusempresa_empresa_de_serveis">Empresa de serveis</string>
+    <string name="tipusempresa_empresa_tecnologica">Empresa tecnològica</string>
+    <string name="tipusempresa_estudi_independent">Estudi independent</string>
+    <string name="tipusempresa_multinacional">Multinacional</string>
+    <string name="tipusempresa_startup">Startup</string>
+    <string name="tipusempresa_subsidiaria">Subsidiària</string>
 </resources>

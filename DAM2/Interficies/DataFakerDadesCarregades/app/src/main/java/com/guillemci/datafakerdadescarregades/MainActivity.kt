@@ -44,7 +44,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 }
 
 fun Fitxer() {
-    R.raw.conjuntDadesFaker
+    R.raw.conjuntfaker
 }
 
 @Composable

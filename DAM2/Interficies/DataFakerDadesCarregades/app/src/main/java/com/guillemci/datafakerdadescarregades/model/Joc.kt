@@ -1,5 +1,6 @@
 package cat.institutmontilivi.guerrers.model
 
+import com.guillemci.datafakerdadescarregades.model.EsNivellDeMostra
 import kotlinx.serialization.Serializable
 
 /**
@@ -10,7 +11,7 @@ import kotlinx.serialization.Serializable
  * i la [dificultat] de l'1 al 10. El [preu] va de 0.0 a 100.0.
  */
 @Serializable
-data class Joc(
+data class Joc (
     val idJoc: String,
     val nom: String,
     val estaEnDesenvolupament: Boolean,
@@ -31,7 +32,7 @@ data class Joc(
     val historialPreus: List<Float> = emptyList(),
     val dlcs: List<String> = emptyList(),
     val equip: String,
-) {
+)  : EsNivellDeMostra {
     @Serializable
     enum class Genere {
         ACCIO,

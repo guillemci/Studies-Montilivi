@@ -1,5 +1,6 @@
 package cat.institutmontilivi.guerrers.model
 
+import com.guillemci.datafakerdadescarregades.model.EsNivellDeMostra
 import kotlinx.serialization.Serializable
 
 /**
@@ -32,7 +33,7 @@ data class Equip(
     val estaActiu: Boolean,
     val idsEmpresa: String,
     val idsJocsEquip: List<String> = emptyList(),
-) {
+) : EsNivellDeMostra {
     val totalTreballadors: Int
         get() = membres.size
 

@@ -1,6 +1,5 @@
 package cat.institutmontilivi.guerrers.model
 
-import com.guillemci.datafakerdadescarregades.model.EsNivellDeMostra
 import kotlinx.serialization.Serializable
 
 /**
@@ -31,7 +30,7 @@ data class Empresa(
     val estatEmpresa: EstatEmpresa,
     val idsCompetencia: List<String> = emptyList(),
     val idsEquip: List<String> = emptyList(),
-) : EsNivellDeMostra {
+) {
     @Serializable
     enum class TipusEmpresa {
         DESENVOLUPADORA,

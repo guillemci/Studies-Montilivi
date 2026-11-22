@@ -110,7 +110,7 @@ object DadesDeMostra {
         equip = "EQ001"
     )
 
-    /** Joc amb valors límit i un nom i lore especialment extensos. */
+    /** Joc amb valors límit i un nom i lore especialment llarg. */
     val jocEspecial = Joc(
         idJoc = "JOC003",
         nom = "The Infinite and Extraordinary Adventures Beyond the Known Universe",
@@ -126,7 +126,31 @@ object DadesDeMostra {
         jugadors = 0,
         puntuacioMetacritic = 100,
         dificultat = 10,
-        lore = "Un univers immens amb una història especialment extensa...",
+        lore = "Un univers immens amb una història especialment Un univers immens amb una història especialment extensa... Un univers immens amb una història" +
+                " especialment extensa... Un univers immens amb una història especialment extensa...Un univers immens amb una història especialment extensa...Un univer" +
+                "s immens amb una història especialment extensa...Un univers immens amb una història especialment extensa...Un univers immens amb una història especialm" +
+                "ent extensa...Un univers immens amb una història especialment extensa... extensa... Un univers immens amb una història especialment extensa... Un univers immens a" +
+                "mb una història especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... Un unive" +
+                "rs immens amb una història especialment extensa...Un univers immens amb una història especialment extensa...Un univers immens amb una història especialment extensa...U" +
+                "n univers immens amb una història especialment extensa... v Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment ext" +
+                "ensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialmen" +
+                "t extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especi" +
+                "alment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una històri" +
+                "a especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una hist" +
+                "òria especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... " +
+                "Un univers immens amb una història especialment Un univers immens amb una història especialment extensa... Un univers immens amb una història" +
+                " especialment extensa... Un univers immens amb una història especialment extensa...Un univers immens amb una història especialment extensa...Un univer" +
+                "s immens amb una història especialment extensa...Un univers immens amb una història especialment extensa...Un univers immens amb una història especialm" +
+                "ent extensa...Un univers immens amb una història especialment extensa... extensa... Un univers immens amb una història especialment extensa... Un univers immens a" +
+                "mb una història especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... Un unive" +
+                "rs immens amb una història especialment extensa...Un univers immens amb una història especialment extensa...Un univers immens amb una història especialment extensa...U" +
+                "n univers immens amb una història especialment extensa... v Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment ext" +
+                "ensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialmen" +
+                "t extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especi" +
+                "alment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una històri" +
+                "a especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una hist" +
+                "òria especialment extensa... Un univers immens amb una història especialment extensa... Un univers immens amb una història especialment extensa... "
+        ,
         notaDesenvolupadors = "Projecte experimental.",
         preu = 0f,
         historialPreus = emptyList(),

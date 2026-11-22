@@ -1,6 +1,5 @@
 package cat.institutmontilivi.guerrers.model
 
-import com.guillemci.datafakerdadescarregades.model.EsNivellDeMostra
 import kotlinx.serialization.Serializable
 
 /**
@@ -32,7 +31,7 @@ data class Joc (
     val historialPreus: List<Float> = emptyList(),
     val dlcs: List<String> = emptyList(),
     val equip: String,
-)  : EsNivellDeMostra {
+) {
     @Serializable
     enum class Genere {
         ACCIO,

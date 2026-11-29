@@ -76,7 +76,8 @@ class GeneradorJoc(
             preu = preu,
             historialPreus = historialPreu(preu),
             dlcs = dlcs(),
-            equip = ""
+            equip = "",
+            colorFons = String.format("#%06X", faker.number().numberBetween(0, 0xFFFFFF + 1))
         )
     }
 }

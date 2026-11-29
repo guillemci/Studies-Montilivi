@@ -39,6 +39,9 @@ data class Joc(
 
     //Relacions classes
     val equip: String,
+
+    //altres
+    val colorFons: String
 )
 
 @Serializable

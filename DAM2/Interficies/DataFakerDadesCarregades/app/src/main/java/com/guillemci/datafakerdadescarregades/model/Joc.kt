@@ -31,6 +31,7 @@ data class Joc (
     val historialPreus: List<Float> = emptyList(),
     val dlcs: List<String> = emptyList(),
     val equip: String,
+    val colorFons: String,
 ) {
     @Serializable
     enum class Genere {

@@ -1,6 +1,7 @@
 package com.guillemci.datafakerdadescarregades.comuns
 
 import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
 import cat.institutmontilivi.guerrers.model.Joc
 import com.guillemci.datafakerdadescarregades.R
 
@@ -20,7 +21,7 @@ fun iconaDe(genere : Joc.Genere) = when(genere) {
     Joc.Genere.MUSICAL -> R.drawable.genere_musical
 }
 
-@DrawableRes
+@StringRes
 fun textDe(genere: Joc.Genere) = when(genere) {
     Joc.Genere.ACCIO -> R.string.genere_accio
     Joc.Genere.AVENTURA -> R.string.genere_aventura
@@ -34,4 +35,22 @@ fun textDe(genere: Joc.Genere) = when(genere) {
     Joc.Genere.TERROR -> R.string.genere_terror
     Joc.Genere.SUPERVIVENCIA -> R.string.genere_supervivencia
     Joc.Genere.MUSICAL -> R.string.genere_musical
+}
+
+@DrawableRes
+fun iconaDe(pegi: Joc.PEGI) = when(pegi) {
+    Joc.PEGI.PEGI_3 -> R.drawable.pegi_3
+    Joc.PEGI.PEGI_7 -> R.drawable.pegi_7
+    Joc.PEGI.PEGI_12 -> R.drawable.pegi_12
+    Joc.PEGI.PEGI_16 -> R.drawable.pegi_16
+    Joc.PEGI.PEGI_18 -> R.drawable.pegi_18
+}
+
+@StringRes
+fun textDe(pegi: Joc.PEGI) = when(pegi) {
+    Joc.PEGI.PEGI_3 -> R.string.pegi_3
+    Joc.PEGI.PEGI_7 -> R.string.pegi_7
+    Joc.PEGI.PEGI_12 -> R.string.pegi_12
+    Joc.PEGI.PEGI_16 -> R.string.pegi_16
+    Joc.PEGI.PEGI_18 -> R.string.pegi_18
 }

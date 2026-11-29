@@ -32,7 +32,7 @@ object DadesDeMostra {
         xarxesSocials = listOf("Instagram", "LinkedIn"),
         estatEmpresa = Empresa.EstatEmpresa.ACTIVA,
         idsCompetencia = emptyList(),
-        idsEquip = mutableListOf("EQ001")
+        idsEquip = mutableListOf("EQ001"),
     )
 
     val equip = Equip(
@@ -83,7 +83,8 @@ object DadesDeMostra {
         preu = 59.99f,
         historialPreus = listOf(59.99f, 49.99f, 39.99f),
         dlcs = listOf("Expansion I", "Expansion II"),
-        equip = "EQ001"
+        equip = "EQ001",
+        colorFons = "#FF6B35"
     )
 
     /** Joc amb diverses col·leccions buides i sense contingut addicional. */
@@ -107,7 +108,8 @@ object DadesDeMostra {
         preu = 0f,
         historialPreus = emptyList(),
         dlcs = emptyList(),
-        equip = "EQ001"
+        equip = "EQ001",
+        colorFons = "#00B4D8"
     )
 
     /** Joc amb valors límit i un nom i lore especialment llarg. */
@@ -155,6 +157,7 @@ object DadesDeMostra {
         preu = 0f,
         historialPreus = emptyList(),
         dlcs = emptyList(),
-        equip = "EQ001"
+        equip = "EQ001",
+        colorFons = "#FF6B35"
     )
 }

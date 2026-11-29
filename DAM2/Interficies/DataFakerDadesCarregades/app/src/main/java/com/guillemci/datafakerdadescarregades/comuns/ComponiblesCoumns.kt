@@ -13,3 +13,4 @@ fun colorDeTextSobre(color: Color) : Color {
 
     return colorRetornar
 }
+

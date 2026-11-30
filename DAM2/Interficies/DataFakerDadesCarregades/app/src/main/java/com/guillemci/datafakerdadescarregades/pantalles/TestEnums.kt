@@ -19,9 +19,14 @@ import com.guillemci.datafakerdadescarregades.comuns.iconaDe
 import com.guillemci.datafakerdadescarregades.comuns.textDe
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import cat.institutmontilivi.guerrers.model.Empresa
+import cat.institutmontilivi.guerrers.model.Equip
 
 @Preview
 @Composable
@@ -30,25 +35,49 @@ fun TestEnumsPreview() {
 }
 
 @Composable
+private fun TitolSeccio(titol: String) {
+    Text(
+        text = titol,
+        style = MaterialTheme.typography.titleLarge,
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp, vertical = 12.dp)
+    )
+}
+
+@Composable
+private fun FilaEnum(@DrawableRes icona: Int, @StringRes text: Int) {
+    Row(
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(
+            painter = painterResource(id = icona),
+            contentDescription = stringResource(id = text)
+        )
+        Text(text = stringResource(id = text))
+    }
+}
+
+@Composable
 fun TestEnums() {
     LazyColumn(modifier = Modifier.fillMaxSize().padding(bottom = 10.dp)) {
-        items(Joc.Genere.entries) {
-            Row(modifier = Modifier.fillMaxWidth()) {
-                Icon(
-                    painter = painterResource(id = iconaDe(it)),
-                    contentDescription = stringResource(id = textDe(it))
-                )
-                Text(text = stringResource(id = textDe(it)))
-            }
-        }
-        items(Joc.PEGI.entries) {
-            Row(modifier = Modifier.fillMaxWidth()) {
-                Icon(
-                    painter = painterResource(id = iconaDe(it)),
-                    contentDescription = stringResource(id = textDe(it))
-                )
-                Text(text = stringResource(id = textDe(it)))
-            }
-        }
+        item { TitolSeccio("Generes") }
+        items(Joc.Genere.entries) { FilaEnum(iconaDe(it), textDe(it)) }
+
+        item { TitolSeccio("Pegi") }
+        items(Joc.PEGI.entries) { FilaEnum(iconaDe(it), textDe(it)) }
+
+        item { TitolSeccio("Tipus Empresa") }
+        items(Empresa.TipusEmpresa.entries) { FilaEnum(iconaDe(it), textDe(it)) }
+
+        item { TitolSeccio("Estat Empresa") }
+        items(Empresa.EstatEmpresa.entries) { FilaEnum(iconaDe(it), textDe(it)) }
+
+        item { TitolSeccio("Especialitat Equip") }
+        items(Equip.Especialitat.entries) { FilaEnum(iconaDe(it), textDe(it)) }
+
+        item { TitolSeccio("Tiers Equip") }
+        items(Equip.TierEquip.entries) { FilaEnum(iconaDe(it), textDe(it)) }
     }
 }

@@ -32,6 +32,7 @@ data class Equip(
     val estaActiu: Boolean,
     val idsEmpresa: String,
     val idsJocsEquip: List<String> = emptyList(),
+    val imatge: String
 ) {
     val totalTreballadors: Int
         get() = membres.size

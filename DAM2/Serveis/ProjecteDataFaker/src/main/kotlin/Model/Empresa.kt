@@ -40,8 +40,6 @@ data class Empresa(
     //Relacions classes
     val idsCompetencia: List<String> = emptyList(),
     val idsEquip: MutableList<String> = mutableListOf(), //FER
-
-    //FER: TOTAL TREBALLADORS DE LA EMPRESA
 )
 
 enum class TipusEmpresa {

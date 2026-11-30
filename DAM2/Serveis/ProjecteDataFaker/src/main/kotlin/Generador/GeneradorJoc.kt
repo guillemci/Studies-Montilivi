@@ -78,7 +78,7 @@ class GeneradorJoc(
             dlcs = dlcs(),
             equip = "",
             colorFons = String.format("#%06X", faker.number().numberBetween(0, 0xFFFFFF + 1)),
-            fotoJoc = faker.avatar().image()
+            fotoJoc = faker.internet().image()
         )
     }
 }

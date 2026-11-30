@@ -11,7 +11,7 @@ import cat.institutmontilivi.guerrers.model.Guerrer.Rang
 import cat.institutmontilivi.guerrers.ui.comuns.FilaDeValor
 import cat.institutmontilivi.guerrers.ui.comuns.FilaInfo
 import cat.institutmontilivi.guerrers.ui.comuns.TitiolDeSeccio
-import cat.institutmontilivi.guerrers.ui.comuns.iconDe
+import cat.institutmontilivi.guerrers.ui.comuns.iconaDe
 import cat.institutmontilivi.guerrers.ui.comuns.textDe
 import cat.institutmontilivi.guerrers.ui.theme.GuerrersTheme
 
@@ -32,7 +32,7 @@ fun PantallaProvaComponibles(
                 icona = R.drawable.rang_novell,
                 text = R.string.rang_novell,
             )
-            FilaDeValor(icona = iconDe(rang),
+            FilaDeValor(icona = iconaDe(rang),
                 text = textDe(rang))
         }
     }

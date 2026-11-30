@@ -32,7 +32,7 @@ fun colorDeTextSobre(color: Color) : Color {
 }
 
 @Composable
-fun TitiolDeSeccio(
+fun TitolDeSeccio(
     titol: String,
     modifier: Modifier = Modifier,
     colorText: Color = MaterialTheme.colorScheme.primary

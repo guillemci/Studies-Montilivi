@@ -122,6 +122,7 @@ class GeneradorEquips(private val faker: FakerPlus)
             estaActiu = estaActiu,
             idsEmpresa = "",
             idsJocsEquip = mutableListOf(),
+            fotoEquip = faker.internet().image()
         )
     }
 

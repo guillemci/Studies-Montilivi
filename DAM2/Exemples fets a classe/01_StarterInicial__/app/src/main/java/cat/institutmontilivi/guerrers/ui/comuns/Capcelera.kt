@@ -1,5 +1,7 @@
 package cat.institutmontilivi.guerrers.ui.comuns
 
+import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -20,6 +22,8 @@ import androidx.compose.ui.graphics.vector.rememberVectorPainter
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import cat.institutmontilivi.guerrers.R
+import cat.institutmontilivi.guerrers.model.Guerrer
 import coil3.compose.AsyncImage
 
 @Composable

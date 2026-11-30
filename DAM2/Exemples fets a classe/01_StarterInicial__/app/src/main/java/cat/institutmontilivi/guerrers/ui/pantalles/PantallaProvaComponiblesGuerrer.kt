@@ -19,7 +19,7 @@ import cat.institutmontilivi.guerrers.ui.comuns.FilaDeValor
 import cat.institutmontilivi.guerrers.ui.comuns.FilaInfo
 import cat.institutmontilivi.guerrers.ui.comuns.ImatgeRodona
 import cat.institutmontilivi.guerrers.ui.comuns.TitiolDeSeccio
-import cat.institutmontilivi.guerrers.ui.comuns.iconDe
+import cat.institutmontilivi.guerrers.ui.comuns.iconaDe
 import cat.institutmontilivi.guerrers.ui.comuns.textDe
 import cat.institutmontilivi.guerrers.ui.theme.GuerrersTheme
 
@@ -83,6 +83,6 @@ fun ContingutGuerrer(g: Guerrer, modifier: Modifier = Modifier)
         FilaInfo("Historia", g.historia)
         FilaInfo("Data incorporacio", g.dataIncorporacio)
         TitiolDeSeccio("Rang")
-        FilaDeValor(iconDe(g.rangMilitar), textDe(g.rangMilitar))
+        FilaDeValor(iconaDe(g.rangMilitar), textDe(g.rangMilitar))
     }
 }

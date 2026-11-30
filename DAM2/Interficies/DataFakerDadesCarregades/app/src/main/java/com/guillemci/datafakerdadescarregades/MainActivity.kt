@@ -11,6 +11,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.guillemci.datafakerdadescarregades.comuns.PreviewCapcaleraInmersio
+import com.guillemci.datafakerdadescarregades.dades.DadesDeMostra
 import com.guillemci.datafakerdadescarregades.debugs.VistaDesenvolupamentEmpresas
 import com.guillemci.datafakerdadescarregades.ui.theme.DataFakerDadesCarregadesTheme
 
@@ -20,7 +22,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             DataFakerDadesCarregadesTheme {
-                VistaDesenvolupamentEmpresas()
+                PreviewCapcaleraInmersio(DadesDeMostra.jocs, DadesDeMostra.equips, DadesDeMostra.empreses)
             }
         }
     }

@@ -84,7 +84,8 @@ object DadesDeMostra {
         historialPreus = listOf(59.99f, 49.99f, 39.99f),
         dlcs = listOf("Expansion I", "Expansion II"),
         equip = "EQ001",
-        colorFons = "#FF6B35"
+        colorFons = "#FF6B35",
+        imatge = "https://robohash.org/xstnaqfh.png"
     )
 
     /** Joc amb diverses col·leccions buides i sense contingut addicional. */
@@ -109,7 +110,8 @@ object DadesDeMostra {
         historialPreus = emptyList(),
         dlcs = emptyList(),
         equip = "EQ001",
-        colorFons = "#00B4D8"
+        colorFons = "#00B4D8",
+        imatge = "https://robohash.org/vcivyzbm.png"
     )
 
     /** Joc amb valors límit i un nom i lore especialment llarg. */
@@ -158,6 +160,7 @@ object DadesDeMostra {
         historialPreus = emptyList(),
         dlcs = emptyList(),
         equip = "EQ001",
-        colorFons = "#FF6B35"
+        colorFons = "#FF6B35",
+        imatge = "https://robohash.org/ewwlmyxg.png"
     )
 }

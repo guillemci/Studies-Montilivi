@@ -41,7 +41,8 @@ data class Joc(
     val equip: String,
 
     //altres
-    val colorFons: String
+    val colorFons: String,
+    val fotoJoc: String
 )
 
 @Serializable

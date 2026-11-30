@@ -32,6 +32,7 @@ data class Joc (
     val dlcs: List<String> = emptyList(),
     val equip: String,
     val colorFons: String,
+    val imatge: String
 ) {
     @Serializable
     enum class Genere {

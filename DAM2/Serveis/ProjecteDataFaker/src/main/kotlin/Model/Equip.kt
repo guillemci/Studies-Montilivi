@@ -29,6 +29,7 @@ data class Equip(
     val guionistes: Int,
     val testers: Int,
     val productors: Int,
+    val
 
     //Estat i organitzacio
     val estaActiu: Boolean,

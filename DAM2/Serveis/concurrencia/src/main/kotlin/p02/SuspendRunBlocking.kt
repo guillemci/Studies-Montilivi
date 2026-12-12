@@ -27,5 +27,5 @@ fun main() {
         log("DIns de run Blocking", Etiqueta.PRINCIPAL)
         descarregaDosFitxers()
     }
-    log ("he sortit de runblocki ng", Etiqueta.PRINCIPAL)
+    log ("he sortit de runblocking", Etiqueta.PRINCIPAL)
 }

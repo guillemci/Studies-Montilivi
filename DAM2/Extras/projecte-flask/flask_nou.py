@@ -86,6 +86,14 @@ def alumne():
 
     return json.dumps(grup.alumnes, default=lambda obj: obj.__dict__, ensure_ascii=False)
 
+@app.route("/classe/<int:id>/delegat")
+def modificar_delegat(id: int):
+    classe = classe(id)
+
+    
+
+
+
 if __name__ == "__main__":
     print(app.url_map)
     app.run(debug=True)

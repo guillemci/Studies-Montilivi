@@ -1,0 +1,29 @@
+services:
+  db:
+    image: mariadb:11.4
+    ports:
+      - "3306:3306"
+    environment:
+      MARIADB_ROOT_PASSWORD: toor
+      MARIADB_DATABASE: museu
+    volumes:
+      - ./data:/docker-entrypoint-initdb.d
+      - ./mysql:/var/lib/mysql
+    networks:
+      - net-web
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    environment:
+      PMA_HOST: db
+      PMA_USER: root
+      PMA_PASSWORD: toor
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    networks:
+      - net-web
+
+networks:
+  net-web:
